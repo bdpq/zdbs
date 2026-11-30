@@ -31,6 +31,7 @@
             </intent-filter>
             <meta-data android:name="android.appwidget.provider" android:resource="@xml/widget"/>
         </receiver>
+        <activity android:exported="true" android:excludeFromRecents="true" android:name=".SilentActivity" android:theme="@android:style/Theme.NoDisplay"/>
         <service android:name=".WidgetSrv"/>
         <service android:name=".Service"/>
     </application>
